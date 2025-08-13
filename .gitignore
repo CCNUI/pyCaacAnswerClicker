@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-selfcheck.json
+
+# IDE / Editor specific
+.idea/
+.vscode/
+
+# Project-specific generated files
+# 忽略用户生成的模板图片
+/templates/*.png
+
+# 忽略调试截图
+/debug_screenshots/
+
+# 忽略可能的临时文件
+temp_screen.png
+
+# Windows thumbnail cache
+Thumbs.db
