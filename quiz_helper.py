@@ -1,4 +1,4 @@
-a# -*- coding: utf-8 -*-
+# -*- coding: utf-8 -*-
 import pyautogui
 import keyboard
 import os
